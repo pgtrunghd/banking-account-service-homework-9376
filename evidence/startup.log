@@ -1,0 +1,26 @@
+banking-app-1  | 
+banking-app-1  |   .   ____          _            __ _ _
+banking-app-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+banking-app-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+banking-app-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+banking-app-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+banking-app-1  |  =========|_|==============|___/=/_/_/_/
+banking-app-1  | 
+banking-app-1  |  :: Spring Boot ::               (v3.5.14)
+banking-app-1  | 
+banking-app-1  | 2026-12-05T13:17:42.219Z  INFO 1 --- [           main] com.banking.BankingApplication           : Starting BankingApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app/app.jar started by root in /app)
+banking-app-1  | 2026-12-05T13:17:42.221Z  INFO 1 --- [           main] com.banking.BankingApplication           : No active profile set, falling back to 1 default profile: "default"
+banking-app-1  | 2026-12-05T13:17:42.758Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+banking-app-1  | 2026-12-05T13:17:42.763Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+banking-app-1  | 2026-12-05T13:17:42.764Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+banking-app-1  | 2026-12-05T13:17:42.778Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+banking-app-1  | 2026-12-05T13:17:42.778Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 498 ms
+banking-app-1  | 2026-12-05T13:17:43.079Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+banking-app-1  | 2026-12-05T13:17:43.086Z  INFO 1 --- [           main] com.banking.BankingApplication           : Started BankingApplication in 1.197 seconds (process running for 1.546)
+banking-app-1  | 2026-12-05T13:17:43.089Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+banking-app-1  | 2026-12-05T13:17:43.196Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@16c1519e
+banking-app-1  | 2026-12-05T13:17:43.197Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+banking-app-1  | 2026-12-05T13:17:43.202Z  INFO 1 --- [           main] com.banking.BankingApplication           : Connected to database: banking_db
+banking-app-1  | 2026-12-05T13:18:07.631Z  INFO 1 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+banking-app-1  | 2026-12-05T13:18:07.632Z  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+banking-app-1  | 2026-12-05T13:18:07.637Z  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms

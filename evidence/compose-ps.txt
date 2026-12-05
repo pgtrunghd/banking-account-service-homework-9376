@@ -1,0 +1,3 @@
+NAME                                  IMAGE                               COMMAND                  SERVICE       CREATED          STATUS                    PORTS
+banking-homework-9375-banking-app-1   banking-homework-9375-banking-app   "java -jar app.jar"      banking-app   42 seconds ago   Up 35 seconds             0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+banking-homework-9375-core-db-1       postgres:15-alpine                  "docker-entrypoint.s…"   core-db       42 seconds ago   Up 41 seconds (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp

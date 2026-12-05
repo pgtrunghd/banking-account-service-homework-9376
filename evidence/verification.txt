@@ -1,0 +1,4 @@
+PASS: both Compose services running; core-db healthy.
+PASS: HikariCP starts and connects to banking_db without Connection refused.
+PASS: HTTP SELECT 1 returns {"result": 1, "database": "banking_db"}
+PASS: psql confirms banking_db.
