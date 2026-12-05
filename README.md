@@ -34,6 +34,8 @@ docker compose down
 docker start quickbite-db
 ```
 
-Volume banking-data giữ dữ liệu sau khi dừng. Ảnh chụp log khởi động banking-app cần bổ sung vào evidence/startup.png để nộp cùng link repository.
+Volume banking-data giữ dữ liệu sau khi dừng. Ảnh chụp Terminal thực tế do người dùng cung cấp, hiển thị HikariCP kết nối thành công và Connected to database: banking_db:
+
+![Log khởi động banking-app](evidence/startup.png)
 
 Lưu ý trên máy thực hiện: Nginx local đang giữ IPv4 8080, Docker nhận qua IPv6. `localhost:8080` truy cập được ứng dụng Banking; `127.0.0.1:8080` có thể đi vào Nginx. Không dừng Nginx của máy trong bài này.
