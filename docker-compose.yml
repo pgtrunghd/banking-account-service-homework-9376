@@ -15,7 +15,7 @@ services:
       interval: 5s
       timeout: 5s
       retries: 10
-  banking-app:
+  account-service:
     build: .
     environment:
       SERVER_PORT: "8080"
